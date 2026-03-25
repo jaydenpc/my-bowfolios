@@ -28,14 +28,14 @@ const ProfileCard = ({ profile }: { profile: ProfileCardData }) => (
       <Card.Body>
         <Card.Text>{profile.bio}</Card.Text>
         <Card.Text>
-          {profile.interests.map((interest) => (
+          {profile.interests?.map((interest) => (
             <Badge key={interest} bg="info" className="mx-1">
               {interest}
             </Badge>
           ))}
         </Card.Text>
         <h5>Projects</h5>
-        {profile.projects.map((project) => (
+        {profile.projects?.map((project) => (
           <TooltipImage
             key={project.name}
             src={project.picture ? project.picture : ''}

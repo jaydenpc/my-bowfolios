@@ -62,6 +62,7 @@ const NavBar: React.FC = () => {
             >
               Interests
             </Nav.Link>
+            <Nav.Link href="/lucky">I`m Feeling Lucky!</Nav.Link>
             {currentUser
               ? [
                   <Nav.Link
